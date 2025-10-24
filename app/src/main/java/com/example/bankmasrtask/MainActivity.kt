@@ -42,6 +42,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextAlign
@@ -102,7 +103,9 @@ fun BankMasrLoginDesign(modifier: Modifier = Modifier) {
             ) {
                 Text(
                     text = stringResource(R.string.language),
-                    color = Paje
+                    color = Paje,
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.ExtraBold
                 )
             }
         }
@@ -137,7 +140,8 @@ fun BankMasrLoginDesign(modifier: Modifier = Modifier) {
             text = stringResource(R.string.forgot_username_password),
             modifier = Modifier.padding(top = 16.dp),
             fontSize = 13.sp,
-            textDecoration = TextDecoration.Underline
+            textDecoration = TextDecoration.Underline,
+            fontWeight = FontWeight.SemiBold
         )
         Button(
             onClick = { /*TODO*/ },
@@ -167,7 +171,8 @@ fun BankMasrLoginDesign(modifier: Modifier = Modifier) {
                 }
             },
             modifier = Modifier.padding(top = 14.dp),
-            fontSize = 13.sp
+            fontSize = 13.sp,
+            fontWeight = FontWeight.SemiBold
         )
         HorizontalDivider(
             modifier = Modifier.padding(top = 48.dp)
@@ -222,8 +227,9 @@ fun OfferImage(
             fontSize = 13.sp,
             modifier = Modifier
                 .padding(top = 2.dp)
-                .size(80.dp),
-            textAlign = TextAlign.Center
+                .size(82.dp),
+            textAlign = TextAlign.Center,
+            fontWeight = FontWeight.SemiBold
         )
     }
 }
